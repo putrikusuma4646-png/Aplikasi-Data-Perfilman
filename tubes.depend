@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1795668340 source:c:\users\asus\documents\pratikum struktur data\tubes\main.cpp
+	"perfilman.h"
+	<limits>
+
+1795668340 c:\users\asus\documents\pratikum struktur data\tubes\perfilman.h
+	<iostream>
+	<string>
+
+1795668340 source:c:\users\asus\documents\pratikum struktur data\tubes\perfilman.cpp
+	"perfilman.h"
+
